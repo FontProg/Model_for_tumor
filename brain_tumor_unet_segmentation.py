@@ -17,8 +17,8 @@ import numpy as np
 import seaborn as sns
 import random
 
-train_dir = '/home/iluchenka_4756/YOLO/sbr-2/train'
-val_dir = '/home/iluchenka_4756/YOLO/sbr-2/valid'
+train_dir = 'train'
+val_dir = 'valid'
 
 train_ann_file = os.path.join(train_dir, '_annotations.coco.json')
 val_ann_file = os.path.join(val_dir, '_annotations.coco.json')
@@ -289,7 +289,7 @@ model.fit(
 
 model.save('unet_brain_tumor_segmentation_V.h5')
 
-test_dir = '/home/iluchenka_4756/YOLO/sbr-2/test'
+test_dir = 'test'
 test_ann_file = os.path.join(test_dir, '_annotations.coco.json')
 test_coco = COCO(test_ann_file)
 
